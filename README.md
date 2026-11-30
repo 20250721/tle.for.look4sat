@@ -2,11 +2,11 @@
 
 This repository automatically checks and updates orbital and transmitter data from various sources every 3 hours for look4sat
 
-**Last Execution:** 2026-11-30 10:17:15 CST
+**Last Execution:** 2026-11-30 20:30:44 CST
 
 ```text
 [upd]  Amsat: updated -> data/Amsat.txt
-[skip] Mmccants: content no change
+[upd]  Mmccants: updated -> data/Mmccants.zip
 [upd]  R4UAB: updated -> data/R4UAB.txt
 [upd]  ARISS: updated -> data/ARISS.txt
 [upd]  Satnogs: updated -> data/Satnogs.txt
