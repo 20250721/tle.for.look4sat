@@ -2,7 +2,7 @@
 
 This repository automatically checks and updates orbital and transmitter data from various sources every 3 hours for look4sat
 
-**Last Execution:** 2026-12-09 01:18:41 CST
+**Last Execution:** 2026-12-09 10:57:29 CST
 
 ```text
 [upd]  Amsat: updated -> data/Amsat.txt
@@ -13,7 +13,7 @@ This repository automatically checks and updates orbital and transmitter data fr
 [upd]  SatNOGS-transmitters: updated -> data/SatNOGS-transmitters.json
 [skip] R4UAB-transmitters: content no change
 [upd]  Celestrak-json: updated -> data/Celestrak-json.json
-[csv]  Celestrak.csv regenerated from JSON (16923 records)
+[csv]  Celestrak.csv regenerated from JSON (16915 records)
 
 ============================================================
 [Generated file urls]
