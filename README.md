@@ -2,14 +2,14 @@
 
 This repository automatically checks and updates orbital and transmitter data from various sources every 3 hours for look4sat
 
-**Last Execution:** 2026-12-21 07:59:24 CST
+**Last Execution:** 2026-12-21 12:00:58 CST
 
 ```text
-[skip] Amsat: content no change
+[upd]  Amsat: updated -> data/Amsat.txt
 [skip] Mmccants: content no change
-[upd]  R4UAB: updated -> data/R4UAB.txt
-[upd]  ARISS: updated -> data/ARISS.txt
-[upd]  Satnogs: updated -> data/Satnogs.txt
+[skip] R4UAB: content no change
+[skip] ARISS: content no change
+[skip] Satnogs: content no change
 [skip] SatNOGS-transmitters: content no change
 [skip] R4UAB-transmitters: content no change
 [upd]  Celestrak-json: updated -> data/Celestrak-json.json
@@ -17,14 +17,14 @@ This repository automatically checks and updates orbital and transmitter data fr
 
 ============================================================
 [Generated file urls]
-https://tle2.486520.xyz/data/ARISS.txt
-https://tle2.486520.xyz/data/R4UAB.txt
-https://tle2.486520.xyz/data/Amsat.txt
 https://tle2.486520.xyz/data/Mmccants.zip
-https://tle2.486520.xyz/data/Celestrak.csv
 https://tle2.486520.xyz/data/Satnogs.txt
-https://tle2.486520.xyz/data/SatNOGS-transmitters.json
+https://tle2.486520.xyz/data/ARISS.txt
 https://tle2.486520.xyz/data/R4UAB-transmitters.json
 https://tle2.486520.xyz/data/Celestrak-json.json
+https://tle2.486520.xyz/data/R4UAB.txt
+https://tle2.486520.xyz/data/Celestrak.csv
+https://tle2.486520.xyz/data/Amsat.txt
+https://tle2.486520.xyz/data/SatNOGS-transmitters.json
 ============================================================
 ```
